@@ -4,10 +4,12 @@
     <title>CRUD - Inicio</title>
 </head>
 <body>
-    <h1>Bienvenido al CRUD (v2)</h1>
-    <ul>
-        <li><a href="listar.php">Listar</a></li>
-        <li><a href="insertar.php">Insertar</a></li>
-    </ul>
+    <h1>Sistema CRUD (v3)</h1>
+    <nav>
+        <a href="listar.php">Listar</a> |
+        <a href="insertar.php">Crear</a> |
+        <a href="actualizar.php">Actualizar</a> |
+        <a href="eliminar.php">Eliminar</a>
+    </nav>
 </body>
 </html>
