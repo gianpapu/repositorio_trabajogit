@@ -33,6 +33,6 @@ if (!$item) die("Registro no encontrado.");
         <input type="text" name="nombre" value="<?= htmlspecialchars($item['nombre']) ?>" required><br><br>
         <button type="submit">Actualizar</button>
     </form>
-    <p><a href="listar.php">← Cancelar</a></p>
+    <p><a href="index.php" class="btn-home">← Volver al inicio</a></p>
 </body>
 </html>

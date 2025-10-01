@@ -19,7 +19,7 @@ $result = $conexion->query("SELECT * FROM items");
         </li>
     <?php endwhile; ?>
     </ul>
-    <p><a href="index.php">← Volver al inicio</a></p>
+    <p><a href="index.php" class="btn-home">← Volver al inicio</a></p>
     
 </body>
 </html>

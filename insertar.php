@@ -22,6 +22,6 @@ if ($_POST) {
         <input type="text" name="nombre" required><br><br>
         <button type="submit">Guardar</button>
     </form>
-    <p><a href="index.php">← Volver al inicio</a></p>
+    <p><a href="index.php" class="btn-home">← Volver al inicio</a></p>
 </body>
 </html>
