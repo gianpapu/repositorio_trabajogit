@@ -7,6 +7,7 @@ $result = $conexion->query("SELECT * FROM items");
 <!DOCTYPE html>
 <html>
 <head><title>Listar - CRUD</title></head>
+<link rel="stylesheet" href="estilos.css">
 <body>
     <h2>Lista de Registros (L1)</h2>
     <ul>
@@ -19,5 +20,6 @@ $result = $conexion->query("SELECT * FROM items");
     <?php endwhile; ?>
     </ul>
     <p><a href="index.php">← Volver al inicio</a></p>
+    
 </body>
 </html>

@@ -2,9 +2,10 @@
 <html>
 <head>
     <title>CRUD - Inicio</title>
+    <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
-    <h1>Sistema CRUD (v3)</h1>
+    <h1>Sistema CRUD </h1>
     <nav>
         <a href="listar.php">Listar</a> |
         <a href="insertar.php">Crear</a> |

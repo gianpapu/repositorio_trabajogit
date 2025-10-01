@@ -14,6 +14,7 @@ if ($_POST) {
 <!DOCTYPE html>
 <html>
 <head><title>Insertar - CRUD</title></head>
+<link rel="stylesheet" href="estilos.css">
 <body>
     <h2>Insertar Nuevo Registro (I1)</h2>
     <form method="POST">

@@ -24,6 +24,7 @@ if (!$item) die("Registro no encontrado.");
 <!DOCTYPE html>
 <html>
 <head><title>Actualizar - CRUD</title></head>
+<link rel="stylesheet" href="estilos.css">
 <body>
     <h2>Actualizar Registro (A1)</h2>
     <form method="POST">
